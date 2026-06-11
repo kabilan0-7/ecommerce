@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width,initial-scale=1.0">
+
+    <title>E-Commerce Catalog</title>
+
+    <link rel="stylesheet"
+          href="ecommerce-style.css">
+</head>
+
+<body>
+
+    <header>
+
+        <h1>E-Commerce Catalog</h1>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search Products">
+
+        <select id="categoryFilter">
+
+            <option value="all">
+                All Categories
+            </option>
+
+            <option value="Mobile">
+                Mobile
+            </option>
+
+            <option value="Laptop">
+                Laptop
+            </option>
+
+        </select>
+
+        <button id="cartBtn">
+            Cart (<span id="cartCount">0</span>)
+        </button>
+
+    </header>
+
+    <main id="productContainer">
+    </main>
+
+    <section id="cartSection">
+
+        <h2>Shopping Cart</h2>
+
+        <div id="cartItems"></div>
+
+    </section>
+
+    <script src="products.js"></script>
+    <script src="ecommerce-app.js"></script>
+
+</body>
+
+</html>
